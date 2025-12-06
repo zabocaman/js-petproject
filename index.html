@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>You’ll Die Soon Anyways — What Happens Till Then?</title>
+  <link rel="stylesheet" href="styles.css"/>
+
+</head>
+<body>
+  
+  <main class="app"> <!-- MAIN APP CONTAINER -->
+    <header class="app-header">
+    
+      <img 
+        class="header-image"
+        src="images/headimage.jgp"
+        alt="App header image placeholder"
+        onerror="this.style.display='none'"
+      /> <!-- optional header image -->
+
+      <h1 class="app-title">You’ll Die Soon Anyways</h1>
+      <p class="app-subtitle">What Happens Till Then?</p>
+
+    </header>
+
+    <section id="inputView" class="card">
+      <h2>What’s Your Sign?</h2>
+      <p class="muted"> <!-- intro text -->
+        Select your birth month and day to discover your zodiac sign.
+      </p>
+
+      <form id="horoscopeForm" class="form"> <!-- INPUT FORM -->
+        <label class="field">
+          <span>Month</span>
+          <select id="monthSelect" required>
+            <option value="" disabled selected>Select month</option>
+            <option value="1">January</option>
+            <option value="2">February</option>
+            <option value="3">March</option>
+            <option value="4">April</option>
+            <option value="5">May</option>
+            <option value="6">June</option>
+            <option value="7">July</option>
+            <option value="8">August</option>
+            <option value="9">September</option>
+            <option value="10">October</option>
+            <option value="11">November</option>
+            <option value="12">December</option>
+          </select>
+        </label>
+
+        <label class="field"> <!-- Day SELECTOR -->
+          <span>Day</span>
+          <select id="daySelect" required>
+            <option value="" disabled selected>Select day</option>
+            <!-- filled by the JS file -->
+          </select>
+        </label>
+
+        <p class="note">
+         Ready to uncover the mysteries of your zodiac sign? Click "Reveal My Sign" to embark on your astrological journey!
+        </p>
+
+        <button type="submit" class="btn primary">Reveal My Sign</button> <!-- SUBMIT BUTTON -->
+      </form>
+    </section>
+
+    <!-- RESULTS VIEW - A SUB PAGE EXPERIMENT -->
+    <section id="resultsView" class="card hidden" aria-live="polite">
+      <button id="backBtn" class="btn ghost" type="button">← Check another birth date</button>
+
+      <div class="results">
+        <h2 id="signName">Your Sign</h2> 
+  
+        <img
+          id="signImage"
+          class="sign-image"
+          src=""
+          alt=""
+          onerror="this.style.display='none'"
+        />
+
+        <h3>About Your Sign</h3>
+        <p id="signDescription"></p>
+
+        <div class="compatibility">
+          <h3>Compatibility</h3>
+          <p><strong>Best Match Today:</strong> <span id="bestMatch"></span></p>
+          <p><strong>Avoid Today:</strong> <span id="avoidMatch"></span></p>
+        </div>
+
+        <!-- Optional block 'should have stuff' -->
+        <div class="daily-reading">
+          <h3>Today’s Reading </h3>
+          <p id="dailyReading"></p>
+        </div>
+      </div>
+
+      <button id="tryAgainBtn" class="btn secondary" type="button">Try Again</button>
+    </section>
+
+    <footer class="footer muted">
+      For entertainment only. You are not going to die soon anyways.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

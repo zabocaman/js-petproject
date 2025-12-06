@@ -1,0 +1,154 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg-overlay: rgba(10, 10, 10, 0.7);
+  --card-bg: rgba(255, 255, 255, 0.92);
+  --text: #121212;
+  --muted: #666;
+  --primary: #111;
+  --primary-text: #fff;
+  --secondary: #f0f0f0;
+  --radius: 18px;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  min-height: 100vh;
+
+  background:
+    linear-gradient(var(--bg-overlay), var(--bg-overlay)),
+    url("images/backgroundimage.jpg") center/cover no-repeat fixed;
+
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+}
+
+.app {
+  width: 100%;
+  max-width: 720px;
+  display: grid;
+  gap: 18px;
+}
+
+.app-header {
+  text-align: center;
+  padding: 10px 10px 0;
+  color: white;
+}
+
+.header-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  margin-bottom: 10px;
+}
+
+.app-title {
+  font-size: 2rem;
+  letter-spacing: 0.5px;
+}
+
+.app-subtitle {
+  margin-top: 6px;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  display: grid;
+  gap: 14px;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+
+select {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  background: white;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #333;
+  background: #fafafa;
+  border-left: 4px solid #111;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+.results {
+  display: grid;
+  gap: 10px;
+}
+
+.sign-image {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 16px;
+  background: #e9e9e9;
+  margin: 4px 0 8px;
+}
+
+.compatibility, .daily-reading {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 12px;
+  border-radius: 12px;
+  display: grid;
+  gap: 6px;
+}
+
+.btn {
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 1rem;
+  border: 1px solid transparent;
+  transition: transform 0.04s ease, opacity 0.2s ease;
+}
+
+.btn:active { transform: translateY(1px); }
+
+.btn.primary {
+  background: var(--primary);
+  color: var(--primary-text);
+}
+
+.btn.secondary {
+  background: var(--secondary);
+  border-color: #ddd;
+}
+
+.btn.ghost {
+  background: transparent;
+  border-color: #ddd;
+  justify-self: start;
+}
+
+.muted { color: var(--muted); }
+
+.hidden { display: none; }
+
+.footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #eaeaea;
+}
